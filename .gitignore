@@ -1,0 +1,12 @@
+# 루트의 모든 파일과 폴더 제외
+/*
+
+# 소스 폴더 허용
+!/Inc/
+!/Inc/**
+!/Src/
+!/Src/**
+
+# Git 설정 파일 허용
+!/.gitignore
+!/.gitattributes
