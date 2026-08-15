@@ -1,5 +1,5 @@
 //
-// Created by 정성봉 on 2026. 8. 15..
+// Created by JSB on 2026. 8. 15..
 //
 
 #ifndef BNB_MSD_PROJECT_VER1_0_TICK_TIMER_H
